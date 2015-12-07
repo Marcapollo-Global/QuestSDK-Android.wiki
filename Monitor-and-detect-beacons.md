@@ -1,6 +1,4 @@
-### Monitor and detect beacons.
-
-To start monitoring beacons with the same UUID, you can just create a Beacon with UUID configured correctly while set both major and minor to 0.
+To start monitoring beacons with the same UUID, you can just create a Beacon object with UUID configured correctly while set both major and minor to 0.
 
 ```java
 public class ScanBeaconListActivity extends BeaconListActivity implements BeaconMonitorConsumer {
