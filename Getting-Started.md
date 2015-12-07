@@ -21,4 +21,5 @@
         });
 ```
 
-### Step 3. Once authorization is completed successfully, you can start to request Quest backend.
+### Step 3. Start to request Quest backend.
+Once authorization is completed successfully, you can start to request Quest backend
