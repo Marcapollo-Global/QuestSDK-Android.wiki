@@ -5,3 +5,5 @@ Welcome to the QuestSDK-Android wiki!
 [[Get application beacons]]
 
 [[Monitor and detect beacons]]
+
+[[Get application stores]]
