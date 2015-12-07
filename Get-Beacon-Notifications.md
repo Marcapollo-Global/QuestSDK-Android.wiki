@@ -3,7 +3,7 @@
 QuestSDK.getInstance().listBeaconNotifications(beacon, new QueryCallback<ListResult<Notification>>() {
     @Override
     public void onComplete(ListResult<Notification> result) {
-        /* handle notification */
+        /* handle notifications */
     }
 
     @Override
