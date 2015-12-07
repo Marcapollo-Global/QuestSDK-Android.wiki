@@ -4,4 +4,4 @@ Welcome to the QuestSDK-Android wiki!
 
 [[Get application beacons]]
 
-[[Scan beacons]
+[[Scan beacons]]
