@@ -7,3 +7,11 @@ Welcome to the QuestSDK-Android wiki!
 [[Monitor and detect beacons]]
 
 [[Get application stores]]
+
+[[Get Store Beacons]]
+
+[[Get Beacon Notifications]]
+
+[[Get Beacon Flyers]]
+
+[[Get Beacon Stores]]
